@@ -25,11 +25,11 @@ Kasutaja saab vaadata teiste tehtud postitusi erinevate riikide kohta.
 User Story: Veebilehe külastajana tahan vaadata teiste postitusi nende eelneva(te) reisi(de) kohta, et tekiks ülevaade erinevatest riikidest.
 1.Task: Teha funktsioon, mis võimaldab võtta andmebaasist salvestatud postitused. 
 Vastutaja:Aleksander
-Mahuhinnang: 4h
+Mahuhinnang: 6h
 Tähtaeg:07.03.2018
 2.Task: Teha funktsionaalsus, kus pealehel postitusele vajutades avaneb see postitus  pikemas versioonis andmebaasist saadud reisilooga
 Vastutaja:Aleksander
-Mahuhinnang: 3h
+Mahuhinnang: 4h
 Tähtaeg:07.03.2018
 
 
