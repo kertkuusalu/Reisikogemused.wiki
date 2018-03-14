@@ -1,11 +1,15 @@
 ### Keep:
 * osaleme igas loengus ja harjutustunnis
+* Iganädalased meetingud 
+
+### Stop:
 * 
 
-Stop-
+### Start:
+* Iga neljap või reede saame kokku ja teeme koos projekti
 
-Start-
+### Less:
+* vähem vabandusi
 
-Less-
-
-More-
+### More:
+* Rohkem aega panustada
