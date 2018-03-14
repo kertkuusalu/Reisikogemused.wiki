@@ -1,6 +1,6 @@
-## Keep-
+### Keep:
 * osaleme igas loengus ja harjutustunnis
-
+* 
 
 Stop-
 
