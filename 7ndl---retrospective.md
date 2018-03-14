@@ -3,7 +3,7 @@
 * Iganädalased meetingud 
 
 ### Stop:
-* 
+* viimasele hetkele asjade jätmise
 
 ### Start:
 * Iga neljap või reede saame kokku ja teeme koos projekti
