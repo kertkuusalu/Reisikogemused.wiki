@@ -15,4 +15,5 @@ Võimalus postitada kommentaare tehtud postitustele.
 3. Iteratsioon
 
 vigade parandamine
-Nuppudega kaart, kui vajutad nuppu avaneb postituste list selle koha kohta.
+Valmis teha taskid, mis on jäid tegematta.
+
