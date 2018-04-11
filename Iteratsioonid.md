@@ -17,3 +17,4 @@ Võimalus postitada kommentaare tehtud postitustele.
 Vigade parandamine.
 Valmis teha taskid, mis on jäid tegemata.
 Võimalus kasutajatel registreerida veebilehele.
+Unit testid back-endi jaoks.
