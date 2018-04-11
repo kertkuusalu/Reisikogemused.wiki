@@ -15,5 +15,5 @@ Võimalus postitada kommentaare tehtud postitustele.
 3. Iteratsioon
 
 vigade parandamine
-Valmis teha taskid, mis on jäid tegematta.
+Valmis teha taskid, mis on jäid tegemata.
 
