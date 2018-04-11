@@ -14,6 +14,6 @@ Võimalus postitada kommentaare tehtud postitustele.
 
 3. Iteratsioon
 
-vigade parandamine
+Vigade parandamine.
 Valmis teha taskid, mis on jäid tegemata.
-
+Võimalus kasutajatel registreerida veebilehele.
