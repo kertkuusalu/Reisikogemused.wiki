@@ -6,19 +6,11 @@ Kasutaja saab vaadata teiste tehtud postitusi erinevate riikide kohta.
 
 2. Iteratsioon:
 
-Riigi valimisel kuvab veebileht tabeli PEALKIRI/RIIK/LINN/VAATAMISVÄÄRSUS atribuutidega.
-User Story: Veebilehe külastajana tahan võimalust filtreerida teiste postitusi erinevate atribuutidega(riik, linn, vaatamisväärsused), et tahetud postituste leidmine toimuks kiiremini.
-1 Task:
-Vastutaja:
-Mahuhinnang:
-Tähtaeg:
-
-Veebilehe kasutaja saab luua endale konto.
+Teha vaade, kus kuvatakse andmebaasist tehtud postitused ja nende sisu.
+Võimalus lisada pilte urli-ga postitades enda lugusid.
 Otsingumootor.
 Veebilehe ilusam/täpsem disain.
-Kasutaja saab lisada kommentaare/(pilte)/soovitusi enda reisist.
-Teised kasutajad saavad kommenteerida teiste kasutajate poolt tehtud postitusi.
-Teema algataja saab vastata teiste kasutajate poolt jäetud kommentaaridele.
+Võimalus postitada kommentaare tehtud postitustele.
 
 3. Iteratsioon
 
