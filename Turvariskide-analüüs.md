@@ -7,7 +7,7 @@ Kontrollitud SQL Injection postituse kuvamiseks.
 http://localhost:8080/posts/81%20OR%201=1
 Tulemus : Ei õnnestu kuvada kõiki postitusi.JPARepository juba hoiab ära SQL injectioni probleemid.
 
-Kontrollitud <script>alert('Injected!');</script>.
+Kontrollitud <script>alert('Injected!');</script> lisamine postituse sisuks.
 Tulemus : Ei juhtu midagi, mida ei tohiks juhtuda.
 
 Kokkuvõte : Meie rakenduses on tarvis kontrollida turvalisust kahel funktsionaalsusel ( Kasutaja ja postitused ).
